@@ -4,4 +4,4 @@ This repository hosts the privacy policy for the Miora: Cycle Tracker Android ap
 
 Read it here: https://quaziwork-cloud.github.io/miora-privacy/
 
-Questions about the policy: open an issue in this repository.
+Questions about the policy: quazi.work@gmail.com
