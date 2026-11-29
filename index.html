@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miora Privacy Policy</title>
+<meta name="description" content="Privacy policy for Miora: Cycle Tracker. Your data stays on your phone.">
+<style>
+  :root { --bg:#faf7f5; --text:#2d2326; --muted:#6e5660; --accent:#9e4f78; --card:#ffffff; --line:#eadfe3; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16121a; --text:#ede9f5; --muted:#b5a2ab; --accent:#e2a3c2; --card:#201a26; --line:#352b3d; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Bengali", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+  header { display:flex; gap:16px; align-items:center; margin-bottom:8px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size:1.8rem; line-height:1.2; margin:0; }
+  .date { color:var(--muted); margin:4px 0 28px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  .summary { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 20px; }
+  .summary ul { margin:0; padding-left:20px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:12px; overflow:hidden; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:600; }
+  code { background:var(--line); padding:1px 6px; border-radius:6px; font-size:.92em; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Miora app icon">
+    <div><h1>Miora: Cycle Tracker<br>Privacy Policy</h1></div>
+  </header>
+  <p class="date">Effective date: 29 November 2026</p>
+
+  <div class="summary">
+    <ul>
+      <li>Miora does not collect, store, or share any of your data on our servers. We do not have servers.</li>
+      <li>Everything you enter stays on your device unless you choose to export it.</li>
+      <li>There are no accounts, no ads, no analytics, and no tracking.</li>
+    </ul>
+  </div>
+
+  <h2>1. Information you enter</h2>
+  <p>You may enter period dates, cycle settings, symptoms, moods, energy and pain levels, flow details, medications, notes, reminder times, and app preferences. This information is stored only in Miora's private storage on your device, which other apps cannot read. We never receive it.</p>
+
+  <h2>2. No internet access</h2>
+  <p>Miora does not request the Android <code>INTERNET</code> permission, so the app cannot send your information anywhere over the internet.</p>
+  <p>The app does include Google Play Billing for optional tips (see section 6). That library requests <code>ACCESS_NETWORK_STATE</code>, which only lets it check whether the phone is online. It does not allow Miora to send data.</p>
+
+  <h2>3. Permissions Miora uses</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Notifications</td><td>Reminders you turn on (period due, check-in, medication).</td></tr>
+    <tr><td>Biometric / fingerprint</td><td>Optional app lock. Your fingerprint or face data never leaves the phone and is never visible to Miora.</td></tr>
+    <tr><td>Vibrate</td><td>Gentle feedback when you tap.</td></tr>
+    <tr><td>Google Play Billing</td><td>Optional tips.</td></tr>
+  </table>
+
+  <h2>4. Exports you choose to make</h2>
+  <p>Data leaves Miora's private storage only when you explicitly export it:</p>
+  <ul>
+    <li><strong>Backup files</strong> (<code>.json</code>). You choose where to save them, for example your phone's storage or Google Drive. You can protect a backup with a passphrase, which encrypts it with AES-256-GCM. We cannot recover a lost passphrase.</li>
+    <li><strong>Doctor reports</strong> (PDF). You choose whether to save or share them.</li>
+    <li><strong>Partner files and notes.</strong> These contain only cycle phases, expected dates, and support tips, never symptoms, moods, medications, or notes. You can protect partner files with a passphrase.</li>
+  </ul>
+  <p>Once you save or share a file, the destination you chose (for example Google Drive or a messaging app) handles it under that service's own privacy policy.</p>
+
+  <h2>5. Feedback</h2>
+  <p>If you use "Send feedback", Miora opens your own email app with a draft. Nothing is sent unless you send that email yourself. The draft contains only what you write, plus, if you leave the option on, one line with the app version, the phone's operating system version, and your app language. No health information is added.</p>
+
+  <h2>6. Optional tips</h2>
+  <p>Tips are processed by Google Play. Google handles the payment under the Google Play Terms of Service and Google's privacy policy. We do not receive your payment details. Tips do not unlock any features.</p>
+
+  <h2>7. Deleting your data</h2>
+  <p>Uninstalling Miora, or clearing its storage in Android settings, permanently deletes all of your data from the device. If you forget your app-lock PIN, Miora offers to erase all data so you can start again. Backup files you exported are not affected; delete them wherever you saved them.</p>
+
+  <h2>8. Children</h2>
+  <p>Miora is intended for people who menstruate, including teenagers, and is not directed at children under 13. Because Miora collects no data, it collects none from children.</p>
+
+  <h2>9. Medical disclaimer</h2>
+  <p>Miora provides general information and estimates based on what you log. It is not a medical device, not a diagnostic tool, and not a method of contraception. Always consult a qualified health professional about your health.</p>
+
+  <h2>10. Changes</h2>
+  <p>If this policy changes, the updated version will be published at this address with a new effective date.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about this policy: open an issue at <a href="https://github.com/quaziwork-cloud/miora-privacy/issues">github.com/quaziwork-cloud/miora-privacy/issues</a>.</p>
+
+  <footer>Miora: Cycle Tracker</footer>
+</main>
+</body>
+</html>
